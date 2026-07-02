@@ -1,0 +1,8 @@
+{
+  "name": "LocalStack Demo",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "features": {
+    "docker-in-docker": "latest"
+  },
+  "postCreateCommand": "pip install localstack awscli boto3"
+}
